@@ -59,21 +59,17 @@ close and reopen Claude (or start a new session in this folder) and say "continu
 
 ## Step 3: GitHub account and access
 
-The website's files are in a private GitHub repository: `https://github.com/satrent/unnyverse`.
+The website's files are in Unny's own GitHub repository: `https://github.com/unnyverse/unnyverse`.
+He signs in to GitHub with his `unnyverse` account.
 
-1. Ask whether he has a GitHub account. If not, have him create one for free at https://github.com/signup
-   (he does this himself in his browser) and tell Trent his username.
-2. Trent has to invite him to the repository. Ask him to check his email for an invitation from GitHub
-   ("satrent invited you to unnyverse") and click **Accept**. If there isn't one yet, he should ask Trent for it.
-   You can still continue to the sign-in step below while he waits.
-3. Check whether he's signed in: `gh auth status`. If not, run:
+1. Check whether he's signed in: `gh auth status`. If not, run:
    ```
    gh auth login --hostname github.com --git-protocol https --web
    ```
    It shows a one-time code and opens the browser. Tell him to copy the code, paste it on the GitHub page, and
    approve. Then run `gh auth setup-git` so Git uses that sign-in.
-4. Confirm access with `gh repo view satrent/unnyverse --json name`. If this fails, the invitation hasn't been
-   accepted yet.
+2. Confirm access with `gh repo view unnyverse/unnyverse --json name`. If this fails, he's probably signed in
+   with a different GitHub account.
 
 ## Step 4: Tell Git who he is
 
@@ -91,7 +87,7 @@ the latest and skip ahead.
 
 Otherwise, ask where he'd like to keep the website (suggest a `Websites` folder in his Documents) and clone it:
 ```
-gh repo clone satrent/unnyverse "<folder>/unnyverse"
+gh repo clone unnyverse/unnyverse "<folder>/unnyverse"
 ```
 Then tell him: in Claude, open that **unnyverse** folder for future sessions. That's how Claude knows it's
 working on his website. If this session isn't already in that folder, have him start a new session there and say

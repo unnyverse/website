@@ -8,9 +8,14 @@ files, and most changes should only touch `content/` and `public/`.
 ## How it's built
 
 - Next.js (App Router) with `output: "export"`: `npm run build` writes a plain static site to `out/`.
-- Hosted on **Vercel**, connected to the GitHub repo `satrent/unnyverse`. Every push to `main` builds and
+- Hosted on Unny's own **Vercel** account (team `unnyverse`, project `unnyverse`, address
+  https://unnyverse.vercel.app), connected to Unny's GitHub repo `unnyverse/unnyverse`. Every push to `main` builds and
   publishes the live site, usually within a minute or two. Pushes to any other branch get a separate preview
   address and don't touch the live site.
+- unnyverse.org itself is still managed at Squarespace and points to the old Squarespace site. Unny will point it
+  at Vercel himself; don't change it unless he asks.
+- Until December 2026 the site was built from Trent's copy, `satrent/unnyverse` (kept here as the `trent`
+  remote). It no longer gets updates; push only to `origin`.
 - `vercel.json` holds the hosting settings that Next.js's static export can't: redirects from old addresses and
   the `X-Robots-Tag` header. Don't add `redirects`/`headers` to `next.config.ts`; static export ignores them.
 - No database, no CMS, no server code. Everything is read from files at build time by `lib/content.ts`.
