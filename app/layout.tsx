@@ -20,8 +20,7 @@ export const metadata: Metadata = {
   alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: "Unny Nambudiripad · Blog" }] } },
 };
 
-// The small menu Unny asked for. Shown in the header and the footer.
-// Blog is footer-only (Unny asked to take it out of the header).
+// The small menu shown in the footer. (Unny asked to take the links out of the header.)
 const menu = [
   { href: "/contact/", label: "Contact me" },
   { href: "/mailing-list/", label: "Mailing list" },
@@ -38,13 +37,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/images/site/logo.png" alt="Unny Nambudiripad" width={190} height={50} />
             </Link>
-            <nav className="small-menu" aria-label="Main">
-              {menu.map((m) => (
-                <Link key={m.href} href={m.href}>
-                  {m.label}
-                </Link>
-              ))}
-            </nav>
           </div>
         </header>
 
