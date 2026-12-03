@@ -63,6 +63,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/resume/">Resume</Link>
             </nav>
             <p className="fine">© {new Date().getFullYear()} Unny Nambudiripad · pronouns: he / him / his</p>
+            <p className="fine">
+              Except where noted, this work is licensed under a{" "}
+              <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">
+                Creative Commons Attribution-NonCommercial 4.0 International License
+              </a>
+              .
+            </p>
           </div>
         </footer>
       </body>
