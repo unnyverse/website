@@ -9,7 +9,7 @@ files, and most changes should only touch `content/` and `public/`.
 
 - Next.js (App Router) with `output: "export"`: `npm run build` writes a plain static site to `out/`.
 - Hosted on Unny's own **Vercel** account (team `unnyverse`, project `unnyverse`, address
-  https://unnyverse.vercel.app), connected to Unny's GitHub repo `unnyverse/unnyverse`. Every push to `main` builds and
+  https://unnyverse.vercel.app), connected to Unny's GitHub repo `unnyverse/website`. Every push to `main` builds and
   publishes the live site, usually within a minute or two. Pushes to any other branch get a separate preview
   address and don't touch the live site.
 - unnyverse.org itself is still managed at Squarespace and points to the old Squarespace site. Unny will point it

@@ -59,7 +59,7 @@ close and reopen Claude (or start a new session in this folder) and say "continu
 
 ## Step 3: GitHub account and access
 
-The website's files are in Unny's own GitHub repository: `https://github.com/unnyverse/unnyverse`.
+The website's files are in Unny's own GitHub repository: `https://github.com/unnyverse/website`.
 He signs in to GitHub with his `unnyverse` account.
 
 1. Check whether he's signed in: `gh auth status`. If not, run:
@@ -68,7 +68,7 @@ He signs in to GitHub with his `unnyverse` account.
    ```
    It shows a one-time code and opens the browser. Tell him to copy the code, paste it on the GitHub page, and
    approve. Then run `gh auth setup-git` so Git uses that sign-in.
-2. Confirm access with `gh repo view unnyverse/unnyverse --json name`. If this fails, he's probably signed in
+2. Confirm access with `gh repo view unnyverse/website --json name`. If this fails, he's probably signed in
    with a different GitHub account.
 
 ## Step 4: Tell Git who he is
@@ -87,7 +87,7 @@ the latest and skip ahead.
 
 Otherwise, ask where he'd like to keep the website (suggest a `Websites` folder in his Documents) and clone it:
 ```
-gh repo clone unnyverse/unnyverse "<folder>/unnyverse"
+gh repo clone unnyverse/website "<folder>/unnyverse"
 ```
 Then tell him: in Claude, open that **unnyverse** folder for future sessions. That's how Claude knows it's
 working on his website. If this session isn't already in that folder, have him start a new session there and say
