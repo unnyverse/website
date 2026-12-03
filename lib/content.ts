@@ -81,16 +81,20 @@ function walk(dir: string): string[] {
   });
 }
 
+// A page with `private: true` in its front matter is left off the site (the file stays in content/).
 export function getAllPages(): Page[] {
-  return walk(PAGES_DIR).map((file) => {
+  return walk(PAGES_DIR).flatMap((file) => {
     const { data, html } = readHtml(file);
+    if (data.private === true) return [];
     const rel = path.relative(PAGES_DIR, file).replace(/\\/g, "/").replace(/\.html$/, "");
-    return {
-      slug: rel.split("/"),
-      title: String(data.title ?? rel),
-      description: data.description ? String(data.description) : undefined,
-      html,
-    };
+    return [
+      {
+        slug: rel.split("/"),
+        title: String(data.title ?? rel),
+        description: data.description ? String(data.description) : undefined,
+        html,
+      },
+    ];
   });
 }
 

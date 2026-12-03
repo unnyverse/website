@@ -1,8 +1,8 @@
 /* Unny's site styles. Colors come from the old unnypn.org site. */
 :root {
   --gold: #edae44;
-  --gold-dark: #b97c10;
-  --pink: #e83556;
+  --gold-dark: #986500; /* darkened from #b97c10 so links are easy to read */
+  --pink: #d6294b; /* darkened from #e83556 so white text on pink is easy to read */
   --teal: #3fb8bb;
   --lime: #b5ac12;
   --ink: #26292c;
@@ -51,7 +51,7 @@ img { max-width: 100%; height: auto; }
 .pill { display: inline-block; padding: 8px 18px; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; }
 .pill:hover { color: #fff; filter: brightness(0.92); }
 .pill-pink { background: var(--pink); }
-.pill-teal { background: var(--teal); }
+.pill-teal { background: #1f7f82; }
 .pill-lime { background: var(--lime); }
 
 /* Headings */
@@ -111,9 +111,9 @@ img { max-width: 100%; height: auto; }
 .event-date { text-align: center; border-radius: 12px; background: var(--pink); color: #fff; padding: 8px 0; height: max-content; line-height: 1.1; }
 .event-date span { display: block; text-transform: uppercase; font-size: 13px; font-weight: 600; }
 .event-date strong { font-size: 28px; }
-.events.past .event-date { background: #c9c9c4; }
-.event.attending .event-date { background: var(--teal); }
-.events.past .event.attending .event-date { background: #c9c9c4; }
+.events.past .event-date { background: var(--muted); }
+.event.attending .event-date { background: #1f7f82; }
+.events.past .event.attending .event-date { background: var(--muted); }
 .event-label { margin: 0 0 4px; color: #1f7f82; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
 .event-when, .event-where { margin: 4px 0; color: var(--muted); font-size: 16px; }
 
@@ -204,12 +204,12 @@ img { max-width: 100%; height: auto; }
 
 .h-job {
   margin: 64px 0 0; padding: 34px 36px; border-radius: 28px; color: #fff;
-  background: radial-gradient(circle at 100% 0, #f2667f 0 140px, transparent 141px), var(--pink);
+  background: radial-gradient(circle at 100% 0, #c4203f 0 140px, transparent 141px), var(--pink);
   display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end;
 }
 .h-job h2 { margin: 0 0 10px; font-size: 36px; font-weight: 800; }
 .h-job p { margin: 0; }
-.h-job .h-kicker { color: #ffe1a8; }
+.h-job .h-kicker { color: #fff; }
 
 .h-join { display: grid; grid-template-columns: 1fr 1.2fr; gap: 36px; align-items: center; margin-top: 24px; }
 .h-join-photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 8px solid var(--cream); box-shadow: 0 0 0 6px var(--lime); }
