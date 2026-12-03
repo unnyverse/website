@@ -102,16 +102,16 @@ export default function Home() {
           <Doodles />
           {/* eslint-disable @next/next/no-img-element */}
           <figure className="polaroid p1">
-            <img src="/images/pages/about/untitled-2920-edit.jpg" alt="Unny smiling outdoors in front of a pine tree" />
+            <img src="/images/home/red-jacket.jpg" alt="Unny in a red jacket and glasses, grinning at the camera" />
           </figure>
           <figure className="polaroid p2">
-            <img src={`${IMG}/triathlon-high-fives/cropped-high-five.jpeg`} alt="Unny giving a high five while running a triathlon" />
-            <figcaption>high fives!</figcaption>
+            <img src="/images/home/bike-helmet.jpg" alt="Unny in a bright green bike helmet, smiling in a sunny park" />
+            <figcaption>on my bike</figcaption>
           </figure>
           <figure className="polaroid p3">
             <img
-              src={`${IMG}/my-thoughts-on-the-animal-and-vegan-advocacy-ava-summit-2023/pxl_20230726_230149932.mp_-scaled-e1694043843353-1030x989.jpg`}
-              alt="Unny and a friend making silly faces at an animal advocacy conference"
+              src="/images/home/potluck-pavilion.jpg"
+              alt="Unny taking a selfie with eight smiling friends around a picnic table by a river"
             />
             <figcaption>with friends</figcaption>
           </figure>
