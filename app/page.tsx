@@ -35,7 +35,7 @@ const themes = [
       "I grew up in Minnesota and spent childhood visits with family in India. Those roots shape how I see justice, community and home, and I love building with South Asian and BIPOC organizers.",
     photo: `${IMG}/my-50th-birthday/a1e1f44b-6aa9-4a7d-96de-183aa8419f93.jpg`,
     alt: "Unny at age six, grinning at the bottom right, with his siblings, cousins and grandparents in India",
-    link: { href: "/pronunciation/", label: "How to say my name" },
+    link: { href: "/blog/india-trip-2017/", label: "Back to India" },
   },
   {
     color: "lime",
@@ -74,7 +74,7 @@ function Doodles() {
 }
 
 export default function Home() {
-  const posts = getAllPosts().slice(0, 3);
+  const posts = getAllPosts().slice(0, 1);
   const today = new Date().toISOString().slice(0, 10);
   const nextEvent = getEvents()
     .filter((e) => (e.end ?? e.start).slice(0, 10) >= today)
@@ -191,7 +191,7 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="blog-title">
-        <h2 id="blog-title" className="h-title">From my blog</h2>
+        <h2 id="blog-title" className="h-title">Latest from my blog</h2>
         <ul className="h-posts">
           {posts.map((p) => (
             <li key={p.slug}>

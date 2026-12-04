@@ -218,7 +218,7 @@ img { max-width: 100%; height: auto; }
 .h-join ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
 .h-join li { padding: 14px 18px; background: var(--cream); border-radius: 16px; }
 
-.h-posts { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.h-posts { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: minmax(0, 520px); gap: 20px; }
 .h-posts a { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); }
 .h-posts img, .h-post-noimg { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; margin-bottom: 6px; transition: transform 0.2s ease; }
 .h-post-noimg { display: grid; place-items: center; background: #fdf3df; color: var(--gold); font-size: 48px; font-weight: 700; }
