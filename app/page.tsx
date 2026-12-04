@@ -42,12 +42,12 @@ const themes = [
     kicker: "Movement",
     title: "Swim, bike, run, repeat",
     text:
-      "Triathlons, running and long bike rides keep me grounded and happy. In 2023 I donated a kidney to a stranger, and I'm still racing and still high-fiving everyone at the finish line.",
+      "Triathlons, running and long bike rides keep me grounded and happy. In 2023 I donated a kidney to a stranger. Now I race on one kidney, and I still high-five everyone at the finish line.",
     photo: `${IMG}/triathlon-high-fives/whatsapp-image-2019-08-31-at-10.19.36-am.jpeg`,
     alt: "Unny and his brother Krishnan in red shirts, wearing finisher medals after a triathlon",
     // Tall photo: keep the faces (upper part) in the frame.
     focus: "center 22%",
-    link: { href: "/kidney/", label: "My kidney donation" },
+    link: { href: "/kidney/", label: "Racing on one kidney" },
   },
 ];
 
@@ -184,7 +184,7 @@ export default function Home() {
             </li>
             <li>
               <strong>Stay in the loop.</strong> One note a month or less, by{" "}
-              <Link href="/mailing-list/">email or WhatsApp</Link>.
+              <Link href="/mailing-list/">email</Link>.
             </li>
           </ul>
         </div>
