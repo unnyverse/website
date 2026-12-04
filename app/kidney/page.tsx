@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getAllPosts } from "@/lib/content";
 import PostList from "@/components/PostList";
 
@@ -12,8 +13,7 @@ export default function KidneyPage() {
       <div className="prose">
         <p>
           I donated a kidney anonymously on December 20, 2023. These are the posts I (and a few friends) wrote before,
-          during and after the donation. Message or email me at <a href="mailto:unnypn@gmail.com">unnypn@gmail.com</a>{" "}
-          if you have questions or want to talk about donating.
+          during and after the donation. <Link href="/contact/">Get in touch</Link> if you have questions or want to talk about donating.
         </p>
       </div>
       <PostList posts={posts} />
