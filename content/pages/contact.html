@@ -18,7 +18,8 @@ originalUrl: "https://unnypn.org/contact/"
     <textarea name="message" rows="6" required></textarea>
   </label>
   <input type="hidden" name="_subject" value="New message from unnyverse.org">
-  <input type="hidden" name="_next" value="https://unnyverse.org/contact/thanks/">
+  <!-- Thanks page on the Vercel address until unnyverse.org points at this site; then change it back to https://unnyverse.org/contact/thanks/ -->
+  <input type="hidden" name="_next" value="https://unnyverse.vercel.app/contact/thanks/">
   <input type="hidden" name="_template" value="box">
   <!-- Bot trap: real people never see or fill this in. -->
   <div style="position:absolute;left:-5000px" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" value=""></div>
@@ -26,3 +27,9 @@ originalUrl: "https://unnypn.org/contact/"
 </form>
 
 <p>Showing up to one of my <a href="/events/">events</a> (or an event I’ll be at) is another great way to connect.</p>
+
+<aside>
+  <h2>Join my mailing list</h2>
+  <p>Get my blog posts and updates by email, about once a month.</p>
+  <p><a href="/mailing-list/">Join my mailing list</a></p>
+</aside>
