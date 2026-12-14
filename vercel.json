@@ -111,6 +111,496 @@
       "source": "/pre/(.*)",
       "destination": "/events/",
       "permanent": true
+    },
+    {
+      "source": "/my-thoughts-on-encompass-disbanding",
+      "destination": "/encompass-disbanding/",
+      "permanent": true
+    },
+    {
+      "source": "/my-thoughts-on-encompass-disbanding/",
+      "destination": "/encompass-disbanding/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-lease-agreement",
+      "destination": "/live-with-me/lease/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-lease-agreement/",
+      "destination": "/live-with-me/lease/",
+      "permanent": true
+    },
+    {
+      "source": "/about/live-with-me",
+      "destination": "/live-with-me/",
+      "permanent": true
+    },
+    {
+      "source": "/about/live-with-me/",
+      "destination": "/live-with-me/",
+      "permanent": true
+    },
+    {
+      "source": "/about/now-archives",
+      "destination": "/now/archives/",
+      "permanent": true
+    },
+    {
+      "source": "/about/now-archives/",
+      "destination": "/now/archives/",
+      "permanent": true
+    },
+    {
+      "source": "/these-days",
+      "destination": "/now/",
+      "permanent": true
+    },
+    {
+      "source": "/these-days/",
+      "destination": "/now/",
+      "permanent": true
+    },
+    {
+      "source": "/unny-nambudiripad-full-name-pronunciation",
+      "destination": "/pronunciation/",
+      "permanent": true
+    },
+    {
+      "source": "/unny-nambudiripad-full-name-pronunciation/",
+      "destination": "/pronunciation/",
+      "permanent": true
+    },
+    {
+      "source": "/unny-nambudiripad-resume",
+      "destination": "/resume/",
+      "permanent": true
+    },
+    {
+      "source": "/unny-nambudiripad-resume/",
+      "destination": "/resume/",
+      "permanent": true
+    },
+    {
+      "source": "/2016/10/19/40th-birthday",
+      "destination": "/blog/40th-birthday/",
+      "permanent": true
+    },
+    {
+      "source": "/2016/10/19/40th-birthday/",
+      "destination": "/blog/40th-birthday/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/05/07/boycott-ar2021",
+      "destination": "/blog/boycott-ar2021/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/05/07/boycott-ar2021/",
+      "destination": "/blog/boycott-ar2021/",
+      "permanent": true
+    },
+    {
+      "source": "/2015/11/09/butternut-squash-bean-corn-soup",
+      "destination": "/blog/butternut-squash-bean-corn-soup/",
+      "permanent": true
+    },
+    {
+      "source": "/2015/11/09/butternut-squash-bean-corn-soup/",
+      "destination": "/blog/butternut-squash-bean-corn-soup/",
+      "permanent": true
+    },
+    {
+      "source": "/2015/04/30/cashew-queso",
+      "destination": "/blog/cashew-queso/",
+      "permanent": true
+    },
+    {
+      "source": "/2015/04/30/cashew-queso/",
+      "destination": "/blog/cashew-queso/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/05/12/donor-training",
+      "destination": "/blog/donor-training/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/05/12/donor-training/",
+      "destination": "/blog/donor-training/",
+      "permanent": true
+    },
+    {
+      "source": "/2022/04/21/encompass-closing",
+      "destination": "/blog/encompass-closing/",
+      "permanent": true
+    },
+    {
+      "source": "/2022/04/21/encompass-closing/",
+      "destination": "/blog/encompass-closing/",
+      "permanent": true
+    },
+    {
+      "source": "/2022/06/29/encompass-thoughts-and-redistribution",
+      "destination": "/blog/encompass-thoughts-and-redistribution/",
+      "permanent": true
+    },
+    {
+      "source": "/2022/06/29/encompass-thoughts-and-redistribution/",
+      "destination": "/blog/encompass-thoughts-and-redistribution/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/09/30/festival-and-fasting",
+      "destination": "/blog/festival-and-fasting/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/09/30/festival-and-fasting/",
+      "destination": "/blog/festival-and-fasting/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/12/28/giving",
+      "destination": "/blog/giving/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/12/28/giving/",
+      "destination": "/blog/giving/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/04/24/great-conference-presentations",
+      "destination": "/blog/great-conference-presentations/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/04/24/great-conference-presentations/",
+      "destination": "/blog/great-conference-presentations/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/10/31/healing",
+      "destination": "/blog/healing/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/10/31/healing/",
+      "destination": "/blog/healing/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/08/18/how-my-cultural-identity-informs-my-animal-advocacy",
+      "destination": "/blog/how-my-cultural-identity-informs-my-animal-advocacy/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/08/18/how-my-cultural-identity-informs-my-animal-advocacy/",
+      "destination": "/blog/how-my-cultural-identity-informs-my-animal-advocacy/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/08/31/how-to-improve-the-animal-rights-national-conference",
+      "destination": "/blog/how-to-improve-the-animal-rights-national-conference/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/08/31/how-to-improve-the-animal-rights-national-conference/",
+      "destination": "/blog/how-to-improve-the-animal-rights-national-conference/",
+      "permanent": true
+    },
+    {
+      "source": "/2013/12/19/how-to-organize-your-email",
+      "destination": "/blog/how-to-organize-your-email/",
+      "permanent": true
+    },
+    {
+      "source": "/2013/12/19/how-to-organize-your-email/",
+      "destination": "/blog/how-to-organize-your-email/",
+      "permanent": true
+    },
+    {
+      "source": "/2014/02/08/i-like-animals",
+      "destination": "/blog/i-like-animals/",
+      "permanent": true
+    },
+    {
+      "source": "/2014/02/08/i-like-animals/",
+      "destination": "/blog/i-like-animals/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/06/18/im-doing-a-triathlon",
+      "destination": "/blog/im-doing-a-triathlon/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/06/18/im-doing-a-triathlon/",
+      "destination": "/blog/im-doing-a-triathlon/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/11/21/in-memory-of-kenny-feldman",
+      "destination": "/blog/in-memory-of-kenny-feldman/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/11/21/in-memory-of-kenny-feldman/",
+      "destination": "/blog/in-memory-of-kenny-feldman/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/04/04/india-trip-2017",
+      "destination": "/blog/india-trip-2017/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/04/04/india-trip-2017/",
+      "destination": "/blog/india-trip-2017/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/17/interview-with-hope-for-the-animals",
+      "destination": "/blog/interview-with-hope-for-the-animals/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/17/interview-with-hope-for-the-animals/",
+      "destination": "/blog/interview-with-hope-for-the-animals/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/02/25/invitation-to-join-me",
+      "destination": "/blog/invitation-to-join-me/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/02/25/invitation-to-join-me/",
+      "destination": "/blog/invitation-to-join-me/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/23/life-updates-february-2021",
+      "destination": "/blog/life-updates-february-2021/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/23/life-updates-february-2021/",
+      "destination": "/blog/life-updates-february-2021/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/03/24/mistakes",
+      "destination": "/blog/mistakes/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/03/24/mistakes/",
+      "destination": "/blog/mistakes/",
+      "permanent": true
+    },
+    {
+      "source": "/2022/10/19/my-birthday-on-october-20",
+      "destination": "/blog/my-birthday-on-october-20/",
+      "permanent": true
+    },
+    {
+      "source": "/2022/10/19/my-birthday-on-october-20/",
+      "destination": "/blog/my-birthday-on-october-20/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/10/19/my-birthday",
+      "destination": "/blog/my-birthday/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/10/19/my-birthday/",
+      "destination": "/blog/my-birthday/",
+      "permanent": true
+    },
+    {
+      "source": "/2023/03/08/my-new-role",
+      "destination": "/blog/my-new-role/",
+      "permanent": true
+    },
+    {
+      "source": "/2023/03/08/my-new-role/",
+      "destination": "/blog/my-new-role/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/11/30/my-thoughts-about-activism-and-wellness",
+      "destination": "/blog/my-thoughts-about-activism-and-wellness/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/11/30/my-thoughts-about-activism-and-wellness/",
+      "destination": "/blog/my-thoughts-about-activism-and-wellness/",
+      "permanent": true
+    },
+    {
+      "source": "/2023/09/06/my-thoughts-on-the-animal-and-vegan-advocacy-ava-summit-2023",
+      "destination": "/blog/my-thoughts-on-the-animal-and-vegan-advocacy-ava-summit-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/2023/09/06/my-thoughts-on-the-animal-and-vegan-advocacy-ava-summit-2023/",
+      "destination": "/blog/my-thoughts-on-the-animal-and-vegan-advocacy-ava-summit-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/09/28/new-job",
+      "destination": "/blog/new-job/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/09/28/new-job/",
+      "destination": "/blog/new-job/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/04/15/our-wellness-and-liberation-half-day-stay-at-home-meditation-retreat",
+      "destination": "/blog/our-wellness-and-liberation-half-day-stay-at-home-meditation-retreat/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/04/15/our-wellness-and-liberation-half-day-stay-at-home-meditation-retreat/",
+      "destination": "/blog/our-wellness-and-liberation-half-day-stay-at-home-meditation-retreat/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/01/31/our-wellness-and-liberation-owl-retreat",
+      "destination": "/blog/our-wellness-and-liberation-owl-retreat/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/01/31/our-wellness-and-liberation-owl-retreat/",
+      "destination": "/blog/our-wellness-and-liberation-owl-retreat/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/07/our-wellness-and-liberation-virtual-meditation-retreats",
+      "destination": "/blog/our-wellness-and-liberation-virtual-meditation-retreats/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/01/07/our-wellness-and-liberation-virtual-meditation-retreats/",
+      "destination": "/blog/our-wellness-and-liberation-virtual-meditation-retreats/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/04/28/preventing-pandemics-and-work",
+      "destination": "/blog/preventing-pandemics-and-work/",
+      "permanent": true
+    },
+    {
+      "source": "/2021/04/28/preventing-pandemics-and-work/",
+      "destination": "/blog/preventing-pandemics-and-work/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/09/22/217",
+      "destination": "/blog/questions-to-guide-your-day/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/09/22/217/",
+      "destination": "/blog/questions-to-guide-your-day/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/31/reflections-on-the-thanksgiving-meditation-retreat-for-animal-advocates",
+      "destination": "/blog/reflections-on-the-thanksgiving-meditation-retreat-for-animal-advocates/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/31/reflections-on-the-thanksgiving-meditation-retreat-for-animal-advocates/",
+      "destination": "/blog/reflections-on-the-thanksgiving-meditation-retreat-for-animal-advocates/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/09/26/retracing-my-steps",
+      "destination": "/blog/retracing-my-steps/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/09/26/retracing-my-steps/",
+      "destination": "/blog/retracing-my-steps/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/05/13/room-available",
+      "destination": "/blog/room-available/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/05/13/room-available/",
+      "destination": "/blog/room-available/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/07/17/thoughts-about-the-animal-rights-national-conference-2018",
+      "destination": "/blog/thoughts-about-the-animal-rights-national-conference-2018/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/07/17/thoughts-about-the-animal-rights-national-conference-2018/",
+      "destination": "/blog/thoughts-about-the-animal-rights-national-conference-2018/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/09/02/triathlon-high-fives",
+      "destination": "/blog/triathlon-high-fives/",
+      "permanent": true
+    },
+    {
+      "source": "/2019/09/02/triathlon-high-fives/",
+      "destination": "/blog/triathlon-high-fives/",
+      "permanent": true
+    },
+    {
+      "source": "/2015/09/05/triathlon",
+      "destination": "/blog/triathlon/",
+      "permanent": true
+    },
+    {
+      "source": "/2015/09/05/triathlon/",
+      "destination": "/blog/triathlon/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/01/16/unnys-next-steps-in-animal-advocacy",
+      "destination": "/blog/unnys-next-steps-in-animal-advocacy/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/01/16/unnys-next-steps-in-animal-advocacy/",
+      "destination": "/blog/unnys-next-steps-in-animal-advocacy/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/03/05/wellness-day-for-animal-advocates-recap",
+      "destination": "/blog/wellness-day-for-animal-advocates-recap/",
+      "permanent": true
+    },
+    {
+      "source": "/2018/03/05/wellness-day-for-animal-advocates-recap/",
+      "destination": "/blog/wellness-day-for-animal-advocates-recap/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/10/03/what-im-up-to",
+      "destination": "/blog/what-im-up-to/",
+      "permanent": true
+    },
+    {
+      "source": "/2017/10/03/what-im-up-to/",
+      "destination": "/blog/what-im-up-to/",
+      "permanent": true
     }
   ]
 }
