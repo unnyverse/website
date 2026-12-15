@@ -13,6 +13,16 @@
   ],
   "redirects": [
     {
+      "source": "/sign-up-to-unnys-email-list",
+      "destination": "/mailing-list/",
+      "permanent": true
+    },
+    {
+      "source": "/sign-up-to-unnys-email-list/",
+      "destination": "/mailing-list/",
+      "permanent": true
+    },
+    {
       "source": "/blog/blog-kidney1",
       "destination": "/blog/i-am-donating/",
       "permanent": true
