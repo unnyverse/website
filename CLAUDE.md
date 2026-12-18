@@ -12,15 +12,15 @@ files, and most changes should only touch `content/` and `public/`.
   https://unnyverse.vercel.app), connected to Unny's GitHub repo `unnyverse/website`. Every push to `main` builds and
   publishes the live site, usually within a minute or two. Pushes to any other branch get a separate preview
   address and don't touch the live site.
-- unnyverse.org itself is still managed at Squarespace and points to the old Squarespace site. Unny will point it
-  at Vercel himself; don't change it unless he asks.
+- unnyverse.org points to this Vercel site (since December 2026). The domain is still registered and its DNS is
+  managed at Squarespace, and email runs on Proton Mail, so don't touch those records unless he asks. unnypn.org
+  redirects here (set up in Vercel); its old addresses are mapped in `vercel.json`.
 - Until December 2026 the site was built from Trent's copy, `satrent/unnyverse` (kept here as the `trent`
   remote). It no longer gets updates; push only to `origin`.
-- `vercel.json` holds the hosting settings that Next.js's static export can't: redirects from old addresses and
-  the `X-Robots-Tag` header. Don't add `redirects`/`headers` to `next.config.ts`; static export ignores them.
+- `vercel.json` holds the hosting settings that Next.js's static export can't: redirects from old addresses
+  and response headers. Don't add `redirects`/`headers` to `next.config.ts`; static export ignores them.
 - No database, no CMS, no server code. Everything is read from files at build time by `lib/content.ts`.
-- Search engines are told not to index the site: the `robots` setting in `app/layout.tsx` and the `X-Robots-Tag`
-  header in `vercel.json`. Remove both together when Trent and Unny decide the site should be found in search.
+- Search engines may index the site (the "don't index" setting and header were removed in December 2026).
 
 ## Where things are
 

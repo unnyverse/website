@@ -13,9 +13,6 @@ export const metadata: Metadata = {
   title: { default: "Unny Nambudiripad", template: "%s · Unny Nambudiripad" },
   description:
     "Unny Nambudiripad collaborates to create a more compassionate and just world — for animals, peace, workers and more.",
-  // Keep search engines from listing the site. To allow it, delete this line and the
-  // X-Robots-Tag header in vercel.json.
-  robots: { index: false, follow: false },
   // Lets feed readers find the blog's RSS feed from any page.
   alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: "Unny Nambudiripad · Blog" }] } },
 };
